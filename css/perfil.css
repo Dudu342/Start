@@ -1,0 +1,54 @@
+body {
+  min-height: 100vh;
+}
+
+header {
+  background-color: rgb(88, 124, 156);
+  position: relative;
+  min-height: 30vh;
+}
+.menu nav {
+  background-color: rgb(88, 124, 156);
+  position: relative;
+  min-height: 10vh;
+  text-decoration: none;
+  list-style-type: none;
+  color: white;
+}
+main {
+  background-color: aliceblue;
+  min-height: 30vh;
+  position: relative;
+}
+footer {
+  background-color: rgb(88, 124, 156);
+  position: relative;
+  min-height: 20vh;
+}
+footer a,header a,footer ul,header ul, .menu nav a{
+  color: white;
+  text-decoration: none;
+  list-style-type: none;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+td {
+  border: 1px solid black;
+  text-align: center;
+  padding: 5%;
+  font-size: 1000 px;
+}
+tr {
+  border: 1px solid black;
+}
+
+.imagensPerfil img {
+  height: 350px;
+  width: 350px;
+}
+.imagemSobreMim img {
+  height: 500px;
+  width: 500px;
+}

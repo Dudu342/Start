@@ -3,12 +3,12 @@ body {
 }
 
 header {
-  background-color: rgb(0, 51, 11);
+  background-color: rgb(88, 124, 156);
   position: relative;
   min-height: 30vh;
 }
 .menu nav {
-  background-color: rgb(0, 51, 11);
+  background-color: rgb(88, 124, 156);
   position: relative;
   min-height: 10vh;
   text-decoration: none;
@@ -21,7 +21,7 @@ main {
   position: relative;
 }
 footer {
-  background-color: rgb(0, 51, 11);
+  background-color: rgb(88, 124, 156);
   position: relative;
   min-height: 20vh;
 }
@@ -35,7 +35,20 @@ table {
   width: 100%;
 }
 td {
+  border: 1px solid black;
   text-align: center;
   padding: 5%;
   font-size: 1000 px;
+}
+tr {
+  border: 1px solid black;
+}
+
+.imagensPerfil img {
+  height: 350px;
+  width: 350px;
+}
+.imagemSobreMim img {
+  height: 500px;
+  width: 500px;
 }
